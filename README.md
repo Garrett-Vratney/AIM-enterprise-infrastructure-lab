@@ -1,4 +1,4 @@
-# AIM-enterprise-infastructure-lab
+# AIM-enterprise-infrastructure-lab
 A collaborative AIM club mentorship project simulating enterprise IT infrastructure using Proxmox, Windows Server, Active Directory, SMB, NFS, and network access management 
 
 # AIM Mentorship Project | Virtualized Enterprise Infrastructure
